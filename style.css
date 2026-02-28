@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* FULL BACKGROUND */
+.full-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(25, 12, 83, 0.85), rgba(10,15,30,0.85)),
+    url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 60px 20px;
+}
+
+/* GLOWING TITLE */
+.glow-text {
+    font-size: 4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #030707,
+                     0 0 20px #00eaff;
+    }
+    to {
+        text-shadow: 0 0 20px #00eaff,
+                     0 0 40px #00eaff,
+                     0 0 60px #00eaff;
+    }
+}
+
+/* TYPING TEXT */
+.typing-text,
+.typing-text-secondary {
+    min-height: 30px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* AI CARD STYLE */
+.ai-card {
+    background: rgba(12, 2, 2, 0.836);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s ease;
+}
+
+.ai-card:hover {
+    transform: translateY(-10px);
+    background: rgba(51, 7, 65, 0.918);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .glow-text {
+        font-size: 2.3rem;
+    }
+}
